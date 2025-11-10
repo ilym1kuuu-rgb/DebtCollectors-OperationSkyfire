@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Title" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("res://scripts/title.gd")
+
+[node name="GameTitle" type="Label" parent="."]
+text = "Debt Collectors: Operation Skyfire"
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.4
+anchor_right = 0.5
+anchor_bottom = 0.4
+offsets = Vector4(-300, -30, 300, 30)
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(1,1,1,1)
+
+[node name="PressKey" type="Label" parent="."]
+text = "Press any key to start"
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.6
+anchor_right = 0.5
+anchor_bottom = 0.6
+offsets = Vector4(-150, -20, 150, 20)
+horizontal_alignment = 1
+vertical_alignment = 1
